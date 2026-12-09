@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Tudor Popescu — Full-stack, Cloud, Real-time 3D and VR/AR developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6f8fa"/><stop offset="1" stop-color="#eef2f6"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#2b7bbf" stop-opacity="0.55"/>
+      <stop offset="0.55" stop-color="#2b7bbf" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#2b7bbf" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2b7bbf" stop-opacity="0.95"/>
+      <stop offset="0.5" stop-color="#2b7bbf" stop-opacity="0.15"/>
+      <stop offset="1" stop-color="#2b7bbf" stop-opacity="0.7"/>
+    </linearGradient>
+    <clipPath id="card"><rect width="1200" height="300" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1200" height="300" fill="url(#bg)"/>
+    <g stroke="#d8dee4" stroke-width="1">
+      <line x1="0" y1="60" x2="1200" y2="60"/><line x1="0" y1="240" x2="1200" y2="240"/>
+      <line x1="80" y1="0" x2="80" y2="300"/>
+    </g>
+    <circle cx="975" cy="150" r="170" fill="url(#halo)"/>
+    <circle cx="975" cy="150" r="78" fill="none" stroke="url(#rim)" stroke-width="2"/>
+    <circle cx="990" cy="143" r="74" fill="#f6f8fa"/>
+    <circle cx="975" cy="150" r="118" fill="none" stroke="#2b7bbf" stroke-opacity="0.18" stroke-width="1"/>
+    <circle cx="975" cy="150" r="150" fill="none" stroke="#2b7bbf" stroke-opacity="0.08" stroke-width="1"/>
+  </g>
+  <g font-family="Geist, Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="112" y="104" fill="#2b7bbf" font-size="15" font-weight="600" letter-spacing="3">INDEPENDENT SOFTWARE DEVELOPER · BRAȘOV, RO</text>
+    <text x="108" y="172" fill="#1f2328" font-size="62" font-weight="700" letter-spacing="-1.5">Tudor Popescu</text>
+    <text x="112" y="212" fill="#57606a" font-size="21" font-weight="400">Full-stack  ·  AWS serverless  ·  Unity &amp; real-time 3D  ·  VR / AR</text>
+  </g>
+</svg>
