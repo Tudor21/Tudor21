@@ -15,14 +15,14 @@ and take on remote collaborations.
 
 ### Selected work
 
-| | Project | What it is | Stack |
-|---|---|---|---|
-| ✦ | **Memoria Viva** | AI storytelling platform that turns family memories into illustrated, narrated story chapters. | React · TypeScript · Cognito · API Gateway · Lambda · DynamoDB · S3 · CloudFront · EventBridge · SQS · OpenAI · Gemini |
-| ◐ | **[Eclipse: Visual Meditation](https://eclipsevisualmeditation.app)** | Visual breathing app with eight synchronized experiences and procedural audio. Offline Android app (no internet or analytics permissions) plus an installable PWA. | JavaScript · Canvas · Android (Java) · PWA |
-| ◇ | **Libelula** *(in development)* | Solarpunk game in Unity with its own medium-poly 3D assets. | Unity · C# · Blender |
-| ◇ | **AI Image Studio** | Image-asset generator with isolated dev / staging / prod environments and scripted promotion between them. | Next.js · TypeScript · OpenAI GPT Image · Firebase / GCP |
-| ◇ | **Planet Quest** | Cross-platform multiplayer game with its web platform and Discord backend. | Custom engine · React · Node.js · Express · PostgreSQL |
-| ◇ | **VR / AR client work** | Virtual Gala, Sharjah Police VR & AR invitation, RHINO AR and more, as main developer. | Unity · Meta Quest 2/3 · PC VR · WebGL · 8th Wall WebAR |
+| Project | What it is | Stack |
+|---|---|---|
+| **Memoria Viva** | AI storytelling platform that turns family memories into illustrated, narrated story chapters. | React · TypeScript · Cognito · API Gateway · Lambda · DynamoDB · S3 · CloudFront · EventBridge · SQS · OpenAI · Gemini |
+| **[Eclipse: Visual Meditation](https://eclipsevisualmeditation.app)** | Visual breathing app with eight synchronized experiences and procedural audio. Offline Android app (no internet or analytics permissions) plus an installable PWA. | JavaScript · Canvas · Android (Java) · PWA |
+| **Libelula** *(in development)* | Solarpunk game in Unity with its own medium-poly 3D assets. | Unity · C# · Blender |
+| **AI Image Studio** | Image-asset generator with isolated dev / staging / prod environments and scripted promotion between them. | Next.js · TypeScript · OpenAI GPT Image · Firebase / GCP |
+| **Planet Quest** | Cross-platform multiplayer game with its web platform and Discord backend. | Custom engine · React · Node.js · Express · PostgreSQL |
+| **VR / AR client work** | Virtual Gala, Sharjah Police VR & AR invitation, RHINO AR and more, as main developer. | Unity · Meta Quest 2/3 · PC VR · WebGL · 8th Wall WebAR |
 
 <sub>Most of this work is private or client code. The full portfolio, with 16 projects, is on <a href="https://popescutudor.com">popescutudor.com</a>.</sub>
 
