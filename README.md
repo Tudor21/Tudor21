@@ -9,7 +9,7 @@
   <a href="mailto:contact@popescutudor.com">contact@popescutudor.com</a>
 </p>
 
-I build software across the web, the cloud and real-time 3D, from serverless AWS products with generative AI
+I build software across the web, the cloud and real-time 3D, from serverless AWS backends
 to Unity experiences for Meta Quest and browser-based AR. I work independently from Brașov, Romania,
 and take on remote collaborations.
 
@@ -17,7 +17,6 @@ and take on remote collaborations.
 
 | Project | What it is | Stack |
 |---|---|---|
-| **Memoria Viva** | AI storytelling platform that turns family memories into illustrated, narrated story chapters. | React · TypeScript · Cognito · API Gateway · Lambda · DynamoDB · S3 · CloudFront · EventBridge · SQS · OpenAI · Gemini |
 | **[Eclipse: Visual Meditation](https://eclipsevisualmeditation.app)** | Visual breathing app with eight synchronized experiences and procedural audio. Offline Android app (no internet or analytics permissions) plus an installable PWA. | JavaScript · Canvas · Android (Java) · PWA |
 | **Libelula** *(in development)* | Solarpunk game in Unity with its own medium-poly 3D assets. | Unity · C# · Blender |
 | **AI Image Studio** | Image-asset generator with isolated dev / staging / prod environments and scripted promotion between them. | Next.js · TypeScript · OpenAI GPT Image · Firebase / GCP |
